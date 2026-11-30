@@ -37,60 +37,6 @@
   },
   {
     "id": 5,
-    "title": "A simulation dataset of corn response to nitrogen input across thousands of fields and multiple years in Indiana",
-    "authors": "Jorge Jola, German Mandrini, Lian Duron, Ana Morales, Daniel Quinn, Megan Bourns, Ignacio Ciampitti",
-    "journal": "Data in Brief",
-    "year": "2026",
-    "url": "https://doi.org/10.1016/j.dib.2026.113402",
-    "doi": "10.1016/j.dib.2026.113402"
-  },
-  {
-    "id": 6,
-    "title": "Spatial assessment of field-scale water use efficiency of an AI-radar guided irrigation system using UAV-derived and OpenET evapotranspiration",
-    "authors": "Udit Debangshi, Prasad Deshpande, P.V. Vara Prasad, Vaishali Sharda, Susan Metzger, Ignacio A. Ciampitti, Gaurav Jha",
-    "journal": "Smart Agricultural Technology",
-    "year": "2026",
-    "url": "https://doi.org/10.1016/j.atech.2026.102255",
-    "doi": "10.1016/j.atech.2026.102255"
-  },
-  {
-    "id": 7,
-    "title": "Bootstrap multimodel aggregation for estimating optimum nitrogen rates in agricultural crops",
-    "authors": "Francisco Palmero, Ignacio A. Ciampitti, Trevor J. Hefley",
-    "journal": "Agronomy Journal",
-    "year": "2026",
-    "url": "https://doi.org/10.1002/agj2.70476",
-    "doi": "10.1002/agj2.70476"
-  },
-  {
-    "id": 8,
-    "title": "Maize-based intercropping systems in Africa increase yields: A meta-analysis",
-    "authors": "Claire Bott, Ana Carcedo, P.V. Vara Prasad, Ignacio A. Ciampitti",
-    "journal": "European Journal of Agronomy",
-    "year": "2026",
-    "url": "https://doi.org/10.1016/j.eja.2026.128143",
-    "doi": "10.1016/j.eja.2026.128143"
-  },
-  {
-    "id": 9,
-    "title": "Assessing inequality in corn plant spacing and yield using Lorenz curves and the Gini coefficient",
-    "authors": "Bhaskar Aryal, Ajay Sharda, Andres Patrignani, Trevor Hefley, Ignacio Ciampitti",
-    "journal": "Precision Agriculture",
-    "year": "2026",
-    "url": "https://doi.org/10.1007/s11119-026-10320-1",
-    "doi": "10.1007/s11119-026-10320-1"
-  },
-  {
-    "id": 10,
-    "title": "Environmental and societal costs of maize production decrease by addressing the uncertainty in nitrogen rate recommendations",
-    "authors": "Francisco Palmero, Eric A. Davidson, Kaiyu Guan, Alison J. Eagle, Hannah E. Birgé, P. V. Vara Prasad, Trevor J. Hefley, Jeffrey R. Schussler, Ignacio A. Ciampitti",
-    "journal": "Nature Communications",
-    "year": "2026",
-    "url": "https://doi.org/10.1038/s41467-026-68988-y",
-    "doi": "10.1038/s41467-026-68988-y"
-  },
-  {
-    "id": 11,
     "title": "Integrating legumes to enhance cereal production: The relative inputs of fertiliser nitrogen and legume biological nitrogen fixation in major wheat and maize producing countries",
     "authors": "Mark B. Peoples, Xiaoxi Li, John A. Kirkegaard, Roger D. Armstrong, Ignacio A. Ciampitti, Angelinus C. Franke, Ken E. Giller, James R. Hunt, Marie-Hélène Jeuffroy, Jagdish K. Ladha, Gilles Lemaire, Long Li, Francisco Palmero, Moritz Reckling, Fernando Salvagiotti, Tesfaye S. Sida, Antony D. Swan, Siyu Zhang, David F. Herridge",
     "journal": "Plant and Soil",
@@ -99,7 +45,70 @@
     "doi": "10.1007/s11104-025-08245-1"
   },
   {
+    "id": 6,
+    "title": "Relevancy of nitrogen nutrition status in low-density tillered maize crops",
+    "authors": "Carlos A. Mejía Álvarez, Diego H. Rotili, Franco Espelet, Karina E. D’Andrea, Ignacio A. Ciampitti, Gustavo Á Maddonni",
+    "journal": "Plant and Soil",
+    "year": "2026",
+    "url": "https://doi.org/10.1007/s11104-025-07980-9",
+    "doi": "10.1007/s11104-025-07980-9"
+  },
+  {
+    "id": 7,
+    "title": "A simulation dataset of corn response to nitrogen input across thousands of fields and multiple years in Indiana",
+    "authors": "Jorge Jola, German Mandrini, Lian Duron, Ana Morales, Daniel Quinn, Megan Bourns, Ignacio Ciampitti",
+    "journal": "Data in Brief",
+    "year": "2026",
+    "url": "https://doi.org/10.1016/j.dib.2026.113402",
+    "doi": "10.1016/j.dib.2026.113402"
+  },
+  {
+    "id": 8,
+    "title": "Spatial assessment of field-scale water use efficiency of an AI-radar guided irrigation system using UAV-derived and OpenET evapotranspiration",
+    "authors": "Udit Debangshi, Prasad Deshpande, P.V. Vara Prasad, Vaishali Sharda, Susan Metzger, Ignacio A. Ciampitti, Gaurav Jha",
+    "journal": "Smart Agricultural Technology",
+    "year": "2026",
+    "url": "https://doi.org/10.1016/j.atech.2026.102255",
+    "doi": "10.1016/j.atech.2026.102255"
+  },
+  {
+    "id": 9,
+    "title": "Bootstrap multimodel aggregation for estimating optimum nitrogen rates in agricultural crops",
+    "authors": "Francisco Palmero, Ignacio A. Ciampitti, Trevor J. Hefley",
+    "journal": "Agronomy Journal",
+    "year": "2026",
+    "url": "https://doi.org/10.1002/agj2.70476",
+    "doi": "10.1002/agj2.70476"
+  },
+  {
+    "id": 10,
+    "title": "Maize-based intercropping systems in Africa increase yields: A meta-analysis",
+    "authors": "Claire Bott, Ana Carcedo, P.V. Vara Prasad, Ignacio A. Ciampitti",
+    "journal": "European Journal of Agronomy",
+    "year": "2026",
+    "url": "https://doi.org/10.1016/j.eja.2026.128143",
+    "doi": "10.1016/j.eja.2026.128143"
+  },
+  {
+    "id": 11,
+    "title": "Assessing inequality in corn plant spacing and yield using Lorenz curves and the Gini coefficient",
+    "authors": "Bhaskar Aryal, Ajay Sharda, Andres Patrignani, Trevor Hefley, Ignacio Ciampitti",
+    "journal": "Precision Agriculture",
+    "year": "2026",
+    "url": "https://doi.org/10.1007/s11119-026-10320-1",
+    "doi": "10.1007/s11119-026-10320-1"
+  },
+  {
     "id": 12,
+    "title": "Environmental and societal costs of maize production decrease by addressing the uncertainty in nitrogen rate recommendations",
+    "authors": "Francisco Palmero, Eric A. Davidson, Kaiyu Guan, Alison J. Eagle, Hannah E. Birgé, P. V. Vara Prasad, Trevor J. Hefley, Jeffrey R. Schussler, Ignacio A. Ciampitti",
+    "journal": "Nature Communications",
+    "year": "2026",
+    "url": "https://doi.org/10.1038/s41467-026-68988-y",
+    "doi": "10.1038/s41467-026-68988-y"
+  },
+  {
+    "id": 13,
     "title": "A novel framework for evaluating farmer resilience: Methodological advances and theoretical foundations",
     "authors": "Moller, K., Nejadhashemi, A.P., Tirgari, M., Junior, N.V., Carcedo, A.J.P., Ciampitti, I., Prasad, P.V.V., Diallo, A.",
     "journal": "Agricultural Systems",
@@ -108,7 +117,7 @@
     "doi": "10.1016/j.agsy.2025.104554"
   },
   {
-    "id": 13,
+    "id": 14,
     "title": "A simulation dataset of corn response to nitrogen input across thousands of fields and multiple years in Indiana",
     "authors": "Jorge Jola, German Mandrini, Lian Duron, Ana Morales, Daniel Quinn, Megan Bourns, Ignacio A. Ciampitti",
     "journal": "",
@@ -117,7 +126,7 @@
     "doi": "10.2139/ssrn.7366090"
   },
   {
-    "id": 14,
+    "id": 15,
     "title": "Assessing in-season N response and recovery of maize from mild N stress",
     "authors": "Bosche, L., Gomez, F., Maddonni, G., Hefley, T., Prasad, P.V.V., Van De Woestyne, B., Ciampitti, I.",
     "journal": "European Journal of Agronomy",
@@ -126,7 +135,7 @@
     "doi": "10.1016/j.eja.2025.127876"
   },
   {
-    "id": 15,
+    "id": 16,
     "title": "Beyond NUE: A focus on true nitrogen gains in cereals",
     "authors": "Fernandez, J.A., Ciampitti, I.A.",
     "journal": "European Journal of Agronomy",
@@ -135,7 +144,7 @@
     "doi": "10.1016/j.eja.2025.127896"
   },
   {
-    "id": 16,
+    "id": 17,
     "title": "Regional drivers of soybean farmers’ yield, seed protein, and oil concentration",
     "authors": "Pereyra, V.M., Hernandez, C., Hefley, T., Sharda, A., Prasad, P.V.V., Puntel, L., Balboa, G.R., Moseley, D., Irby, J.T., Francisco, E., Reis, A.F.B., Prestholt, A., McDanel, J., Carroll, M., Casteel, S.N., Pearson, R., Pristolas, J., Singh, M.P., Kovács, P., Ostlie, M.H., Fulton, J., Kyveryga, P., Ciampitti, I.A.",
     "journal": "Field Crops Research",
@@ -144,22 +153,13 @@
     "doi": "10.1016/j.fcr.2025.110176"
   },
   {
-    "id": 17,
+    "id": 18,
     "title": "Comparing continuous-corn and soybean-corn rotation cropping systems in the U.S. central Midwest: Trade-offs among crop yield, nutrient losses, and change in soil organic carbon",
     "authors": "Li Z, Guan K, Zhou W, Peng B, Nafziger ED, Grant RF, Jin Z, Tang J, Margenot AJ, Lee D, Bernacchi CJ, DeLucia EH, Ciampitti I, Hu T, Ye L, Till J, Jia M",
     "journal": "Agriculture, Ecosystems and Environment.",
     "year": "2025",
     "url": "http://europepmc.org/abstract/AGR/IND609257193",
     "doi": ""
-  },
-  {
-    "id": 18,
-    "title": "Relevancy of nitrogen nutrition status in low-density tillered maize crops",
-    "authors": "Carlos A. Mejía Álvarez, Diego H. Rotili, Franco Espelet, Karina E. D’Andrea, Ignacio A. Ciampitti, Gustavo Á Maddonni",
-    "journal": "Plant and Soil",
-    "year": "2025",
-    "url": "https://doi.org/10.1007/s11104-025-07980-9",
-    "doi": "10.1007/s11104-025-07980-9"
   },
   {
     "id": 19,
